@@ -14,4 +14,13 @@ It has some good Defensive and a good economy.
 
 The KI`s attacks pretty slow because the main focus is still raids.
 
-![](https://imgur.com/a/upOREk6)
+![KI_Name](https://i.imgur.com/n8hNWg5.png)
+![](https://i.imgur.com/rz9DNy4.png)
+![Castles](https://i.imgur.com/n7ZtxLR.png)
+![](https://i.imgur.com/Ct1XYSE.png)
+![](https://i.imgur.com/Qh7nPNR.png)
+![](https://i.imgur.com/pNUTntK.png)
+![](https://i.imgur.com/CXTJzb6.png)
+![](https://i.imgur.com/348I5MC.png)
+![](https://i.imgur.com/nnZUpzw.png)
+![](https://i.imgur.com/o4e2wR4.png)
