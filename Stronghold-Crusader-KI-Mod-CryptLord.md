@@ -1,6 +1,6 @@
 Link to download the KI-Folder:
 
-https://github.com/AkatzukiLeader/Apex/blob/main/Apex-KI.zip
+
 https://github.com/AkatzukiLeader/Apex/blob/main/README.md
 
 **The KI has **
