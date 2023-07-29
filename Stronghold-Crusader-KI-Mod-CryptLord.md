@@ -4,7 +4,7 @@ Link to download the KI-Folder:
 
 - Massive Changes in the Zip below
 
-Updated: 27.07.2023
+Updated: 30.07.2023
 https://github.com/AkatzukiLeader/Apex/blob/main/CryptLord_KI%20(Notwendige%20Datein)%20Update%2030_07_2023.zip
 
 Updated: 27.07.2023
