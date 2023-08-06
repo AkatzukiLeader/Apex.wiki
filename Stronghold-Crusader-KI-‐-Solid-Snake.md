@@ -2,8 +2,9 @@ New Stronghold Crusader KI - Solid Snake
 
 - 4 Castles
 - Solid Snake AIC
-
-Rest while follow on the future
+- Icons
+- Vids
+- Text and Speech
 
 Download:
-https://github.com/AkatzukiLeader/Apex/blob/main/Solid_Snake.zip
+https://github.com/AkatzukiLeader/Apex/blob/main/Solid%20Snake.rar
