@@ -3,6 +3,8 @@ Download here: https://drive.google.com/file/d/1zctvjmGiZR1iXGYMV0gMBQhKTw_7IauU
 Main focus of this AI is weapons production and use of every european unit except horses.
 This AI produces units very fast, but have a rather weak attack even when it attacks with alot of Units.
 
+Metal Gear Solid players will understand "Guns of the Patriots"
+
 Castle 1
 ![](https://i.imgur.com/C7S2UYR.png)
 
