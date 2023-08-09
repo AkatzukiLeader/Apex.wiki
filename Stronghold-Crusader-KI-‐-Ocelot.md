@@ -1,11 +1,11 @@
 Castle 1
-![](https://imgur.com/a/rEW9dIT)
+![](https://i.imgur.com/C7S2UYR.png)
 
 Castle 2
-![](https://imgur.com/a/o93LopK)
+![](https://i.imgur.com/tOX8fmV.png)
 
 Castle 3
-![](https://imgur.com/a/sk4CQ9I)
+![](https://i.imgur.com/f8n8CHe.png)
 
 Castle 4
-![](https://imgur.com/a/kyrVhaz)
+![](https://i.imgur.com/1MehtfA.png)
