@@ -1,4 +1,4 @@
-Download here: https://drive.google.com/file/d/1zctvjmGiZR1iXGYMV0gMBQhKTw_7IauU/view?usp=drive_link
+Download here: https://drive.google.com/file/d/1h9-TgUkJwaoxGPOnjOyVMMd69_Px0Oy8/view?usp=drive_link
 
 Main focus of this AI is weapons production and use of every european unit except horses.
 This AI produces units very fast, but have a rather weak attack even when it attacks with alot of Units.
