@@ -7,4 +7,7 @@ New Stronghold Crusader KI - Solid Snake
 - Text and Speech
 
 Download:
+
+https://drive.google.com/file/d/1Ey93Q4i_N7vqn3oEKamQLdPbyd6rkBlr/view?usp=drive_link
+
 https://github.com/AkatzukiLeader/Apex/blob/main/Solid%20Snake.rar
