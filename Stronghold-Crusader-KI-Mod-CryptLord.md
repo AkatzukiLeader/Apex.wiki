@@ -3,6 +3,8 @@ Link to download the KI-Folder:
 https://drive.google.com/file/d/1J7YrePA1hzDcYS3x_KgR156XcPXicGA-/view?usp=drive_link
 
 
+All my other Ai`s: https://drive.google.com/drive/folders/1S1KimWPl7r7J3m-DfRAEG6HtdEYKpiq6?usp=sharing
+
 
 
 Old Files
